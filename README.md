@@ -716,3 +716,5 @@ The environment is `prod`. Destroy deletes the load balancer, the Cloud SQL data
 - Let `terraform apply` finish. If you must stop it, press Ctrl-C **once** and wait, so Terraform can release the lock.
 - Run Terraform in one terminal at a time.
 - Use `terraform force-unlock` only after confirming nothing else is running.
+
+https://app.brevo.com/transactional/email/real-time

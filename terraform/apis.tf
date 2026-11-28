@@ -14,7 +14,6 @@ locals {
     "secretmanager.googleapis.com",
     "pubsub.googleapis.com",
     "artifactregistry.googleapis.com",
-    "containerscanning.googleapis.com",
     "iam.googleapis.com",
     "iamcredentials.googleapis.com",
     "sts.googleapis.com",
